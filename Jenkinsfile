@@ -14,7 +14,7 @@ pipeline {
         }
         stage('SonarQube Analysis') {
             steps {
-                withSonarQubeEnv('sonarqube') {
+                withSonarQubeEnv('SonarQube-Local') {
                     bat 'mvn org.sonarsource.scanner.maven:sonar-maven-plugin:sonar'
                 }
             }
